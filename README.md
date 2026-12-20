@@ -55,6 +55,7 @@ Title | Description | Type | Author | Tags |
 | [Jira Cloud Issues](https://github.com/darrenmoura/budibase-datasource-jira-cloud-issues) | Connector for Jira Cloud Issues API | Datasource | [Darren Moura McGarry](https://github.com/darrenmoura/) | `Jira` `Atlassian` `Issues` |
 | [Jira Cloud Projects](https://github.com/darrenmoura/budibase-datasource-jira-cloud-projects) | Connector for Jira Cloud Projects API | Datasource | [Darren Moura McGarry](https://github.com/darrenmoura/) | `Jira` `Atlassian` `Projects` |
 | [NocoDB](https://github.com/nocodb/budibase-datasource-nocodb-table) | Connect to NocoDB tables | Datasource | [Fendy Heryanto](https://github.com/fendy3002) | `Tables` `NocoDB` `Spreadsheet`  |
+| [OpiCalc](https://github.com/jjingofarouk/opicalc-api-examples/tree/main/budibase) | Read-only clinical reference API datasource | Datasource | [OpiCalc](https://github.com/jjingofarouk) | `clinical` `healthcare` `api` |
 | [OneLogin - Users](https://github.com/mp-strachan/bb-ds-onelogin-user) | Interface with the OneLogin User API | Datasource | [Matt Strachan](https://github.com/mp-strachan) | `api` `users` `directory` `onelogin`  |
 | [SOAP](https://github.com/melohagan/budibase-datasource-soap) | Connect to SOAP Web Services | API | [Mel O'Hagan](https://github.com/melohagan/) | `xml` `soap` |
 | [SeaTable](https://github.com/seatable/budibase-connector) | Connector for SeaTable collaborative database platform | Datasource | [SeaTable](https://github.com/seatable) | `database` `spreadsheet` `API` |
